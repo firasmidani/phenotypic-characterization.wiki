@@ -18,5 +18,5 @@ Current desired format for plate reader data.
 **H12** | 0.268 | 0.270 | 0.271 | 0.271 | 0.277 | ... | 0.614
 
 Things to consider:
-* index.name
+* index.name: no need because it may be well identifier but for non-plate-based growth, it is something else or none
 * index ID that are not well identifiers for non-plate-based growth data
