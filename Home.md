@@ -1,5 +1,9 @@
 Welcome to the phenotypic-characterization wiki!
 
+Criteria for plate reader text file format:
+
+* must be encoded either in ASCII or BOM (e.g. UTF-8)
+* first row containing data must start with 'A1' (headers above it will be ignored)
 
 Current desired format for plate reader data.
 
