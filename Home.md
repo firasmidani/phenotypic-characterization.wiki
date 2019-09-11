@@ -25,6 +25,6 @@ Things to consider:
 
 Plate_ID   | Isolate  | PM | Replicate | Comments
 :--- | :--- | :--- | :--- | :---
-H078_PM1-1 | H078     | 1  | 1         |         
-H078_PM2-2 | H078     | 2  | 2         |         
+CD1_PM1-1 | H078     | 1  | 1         |         
+CD2_PM2-2 | H078     | 2  | 2         |         
 sham  | sham | |        | Tox+  
