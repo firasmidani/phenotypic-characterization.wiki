@@ -23,6 +23,7 @@ Things to consider:
 
 *meta.txt*
 Plate_ID   | Isolate  | PM | Replicate | Comments
+:--- | :--- | :--- | :--- | :---
 H078_PM1-1 | H078     | 1  | 1         |         
 H078_PM2-2 | H078     | 2  | 2         |         
 sham  | sham | |        | Tox+  
