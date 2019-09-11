@@ -22,6 +22,7 @@ Things to consider:
 * index ID that are not well identifiers for non-plate-based growth data
 
 *meta.txt*
+
 Plate_ID   | Isolate  | PM | Replicate | Comments
 :--- | :--- | :--- | :--- | :---
 H078_PM1-1 | H078     | 1  | 1         |         
