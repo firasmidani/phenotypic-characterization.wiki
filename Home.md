@@ -20,11 +20,3 @@ Current desired format for plate reader data.
 Things to consider:
 * index.name: no need because it may be well identifier but for non-plate-based growth, it is something else or none
 * index ID that are not well identifiers for non-plate-based growth data
-
-*meta.txt*
-
-Plate_ID   | Isolate  | PM | Replicate | Comments
-:--- | :--- | :--- | :--- | :---
-CD1_PM1-1 | H078     | 1  | 1         |         
-CD2_PM2-2 | H078     | 2  | 2         |         
-sham  | sham | |        | Tox+  
