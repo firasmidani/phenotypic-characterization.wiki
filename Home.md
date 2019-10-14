@@ -2,8 +2,8 @@ Welcome to the phenotypic-characterization wiki!
 
 Criteria for plate reader text file format:
 
-* must be encoded either in ASCII or BOM (e.g. UTF-8)
-* first row containing data must start with 'A1' (headers above it will be ignored)
+* Must be encoded either in ASCII or BOM (e.g. UTF-8). This is likely the case for output by most plate readers. 
+* First row containing data must start with 'A1' (headers above it will be ignored). The current version will only accept standard well IDs (A1, B1, ..., G12, H12) of the 96-well micro-plate formats. Future versions should be a bit more flexible.
 
 Current desired format for plate reader data.
 
@@ -17,6 +17,4 @@ Current desired format for plate reader data.
 **...** | ... | ... | ... | ... | ... | ... | ... |  
 **H12** | 0.268 | 0.270 | 0.271 | 0.271 | 0.277 | ... | 0.614
 
-Things to consider:
-* index.name: no need because it may be well identifier but for non-plate-based growth, it is something else or none
-* index ID that are not well identifiers for non-plate-based growth data
+Currently, the text reader will ignore the Time row and assume that the time interval is 600 seconds. See reademe_metadata_and_parameters.pdf for instructions on how to define a different interval than default. 
